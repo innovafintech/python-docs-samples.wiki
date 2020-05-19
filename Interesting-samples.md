@@ -1,4 +1,4 @@
-## Beam template on Dataflow.
+## Beam template on Dataflow
 [run_template](https://github.com/GoogleCloudPlatform/python-docs-samples/tree/master/dataflow/run_template)
 
 ## Dataflow flex templates - Streaming Beam
